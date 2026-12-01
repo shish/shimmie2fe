@@ -28,7 +28,7 @@
         "react-router-dom": "^7.18"
     },
     "devDependencies": {
-        "@graphql-codegen/cli": "^7",
+        "@graphql-codegen/cli": "^8",
         "@graphql-codegen/client-preset": "^6",
         "@types/react": "^19",
         "@types/react-dom": "^19",
